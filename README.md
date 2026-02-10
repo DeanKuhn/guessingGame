@@ -9,4 +9,4 @@ Then you've come to the right place.
 Prepare to face off against the Mersenne Twister as PRNG takes hold...
 ... and eventually, make your way to
 
-$$$ ONE MILLION DOLLARS $$$
+ONE MILLION DOLLARS
