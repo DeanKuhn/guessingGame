@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MessingAround/MessingAround.vcxproj" Id="05ea5581-4784-4ea5-b681-43b2cc7a0672" />
+</Solution>
