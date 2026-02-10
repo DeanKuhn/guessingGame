@@ -1,18 +1,10 @@
-// guess a pseudo-random number made with a twister!
 #include "playGuessingGame.h"
-
-// view your inventory :o
 #include "viewInventory.h"
-
-// get a prize!
 #include "getPrize.h"
-
-// boring intro monologue *yawn* + the most used function in the function at the function (where the funk the function?)
 #include "intro.h"
 
 #include <iostream>
 #include <limits>
-
 
 static void gameWon()
 {
@@ -132,7 +124,6 @@ static void gameWon()
 	std::cout << "Final win/loss percentage: " << stats::winLossPercentage << '\n';
 }
 
-
 // home state action
 static void mainGameLoop()
 {
@@ -141,7 +132,6 @@ static void mainGameLoop()
 		std::cout << "Your are entering the HOME state.\n\n";
 
 		updateCheck();
-
 
 		bool quit{ false };
 
@@ -154,6 +144,7 @@ static void mainGameLoop()
 		std::cout << "Press (e) to view inventory.\n";
 		std::cout << "Press (g) to play game.\n";
 		std::cout << "Press (p) to win a prize.\n";
+		std::cout << "Press (r) to review rules.\n";
 
 		char input{};
 		std::cin >> input;
@@ -172,7 +163,7 @@ static void mainGameLoop()
 
 		if (input == 'p') getPrize();
 
-		if (input == 'r') introMonologue();
+		if (input == 'r') ruleRecap();
 
 		if (input == 'q')
 		{

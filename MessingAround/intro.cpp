@@ -9,7 +9,7 @@ void clearbuffer()
 	std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 }
 
-// press enter to continue
+// press enter to continue (redundant function, I know)
 void pressToContinue()
 {
 	std::cin.clear();
@@ -23,8 +23,6 @@ void pressToContinueGameVersion()
 	std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 	std::cin.get();
 }
-
-
 
 // long monologue at the beginning, going over rules and such
 void introMonologue()
@@ -43,7 +41,7 @@ void introMonologue()
 
 	clearbuffer();
 	std::cout << '\n';
-	std::cout << "Welcome to the guessing game, with:\n";
+	std::cout << "Welcome to the #1 guessing game, with:\n";
 	std::cout << "1) Monetary raises!\n";
 	std::cout << "2) Prize betting!\n";
 	std::cout << "3) Stat tracking!\n";
@@ -56,7 +54,7 @@ void introMonologue()
 	std::cout << "First up, an explanation on the rules:\n";
 	pressToContinue();
 	std::cout << "The objective is to become a millionare.  You start with $10 dollars.\n\n";
-	std::cout << "You will be playing a number guessing game.  However, the game will purposefully be rigged so that you will always have one guess less than the minimum amount needed to always guess the correct number.\n";
+	std::cout << "You will be playing a number guessing game.  However, the game will purposefully be rigged so that you will always have one or morew guesses less than the minimum amount needed to always guess the correct number.\n";
 	pressToContinue();
 	std::cout << "As an example, say that I give you a range of 100 numbers.  One through 100.  In seven guesses, you should always be able to guess the number correctly through binary elimination:\n";
 	pressToContinue();
@@ -107,9 +105,9 @@ void introMonologue()
 	pressToContinue();
 
 	// inventory shenanigans
-	std::cout << "Now, a lesson on the controls.  Spoiler: they're easy.\n";
+	std::cout << "You will be able to see you inventory/stats while you play.\n";
 	pressToContinue();
-	std::cout << "Press 'e' to see your inventory.  You can only see your inventory when you're in the HOME state.  Your inventory review:\n";
+	std::cout << "Press 'e' to see your inventory.  You can only see your inventory when you're in the HOME state.  Your inventory reviews:\n";
 	pressToContinue();
 	std::cout << "1) Your balance ($ in wallet)";
 	pressToContinue();

@@ -7,4 +7,12 @@ int randomNumberGenerator(int bound);
 
 void doGameAgain();
 
+void ruleRecap();
+
+void viewGameRules();
+
+void viewPrizeRules();
+
+void viewObjectiveRules();
+
 #endif

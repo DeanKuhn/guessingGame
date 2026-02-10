@@ -4,7 +4,6 @@
 
 #include <iostream>
 
-
 // namespace for all the stats stuff
 namespace stats
 {
@@ -30,7 +29,6 @@ namespace stats
 	int totalMoneyEarned{};
 }
 
-
 void viewInventory()
 {
 	using namespace stats;
@@ -43,31 +41,12 @@ void viewInventory()
 	std::cout << "Next level at $" << nextLevelAt << '\n';
 	std::cout << "Next raise at " << nextRaiseAt << " games won\n";
 	std::cout << "Games won: " << gamesWon << '\n';
-	std::cout << "Press 't' and hit enter to see more game stats!\n";
-	std::cout << "Otherwise, press any key and hit enter to go back home.\n";
 
-	char gameStats{};
-	std::cin >> gameStats;
-
-	if (gameStats == 't')
-	{
-		std::cout << '\n';
-		std::cout << "Games lost: " << gamesLost << '\n';
-		std::cout << "Win/Loss percentage: " << winLossPercentage << '\n';
-		std::cout << "Prizes played: " << prizesEarned << '\n';
-
-		std::cout << "Press enter to return home.\n\n";
-		pressToContinueGameVersion();
-	}
-	else std::cout << '\n';
+	pressToContinueGameVersion();
+	std::cout << "\n\n";
 }
 
-
 // increments moneyWon after a certain amount of games won
-// I was told early returns are a sin, however I am too lazy to add some random bool
-// and a bunch of unnecessary nests
-
-// please look away
 void checkGamesWon()
 {
 	using namespace stats;
@@ -137,7 +116,6 @@ void checkGamesWon()
 		return;
 	}
 }
-
 
 // increments levels based on money in wallet
 // if you gain a level, moneyLost per game increases
@@ -228,8 +206,6 @@ void checkLevel()
 		return;
 	}
 }
-
-
 
 void updateCheck()
 {

@@ -6,14 +6,11 @@
 #include <random>
 #include <limits>
 
-
-
 // for double or nothing
 void doGameAgain()
 {
 	playGuessingGame();
 }
-
 
 // random number generator
 int randomNumberGenerator(int bound)
@@ -26,8 +23,6 @@ int randomNumberGenerator(int bound)
 	return randNum(mt);
 }
 
-
-
 // main guessing game
 void playGuessingGame()
 {
@@ -37,7 +32,7 @@ void playGuessingGame()
 	std::cout << "a), bound = 100, 6 guesses (1x money)\n";
 	std::cout << "b), bound = 30, 4 guesses (2x money)\n";
 	std::cout << "c), bound = 10, 2 guesses (3x money)\n";
-	std::cout << "d), bound = 2,147,483,647 (10x money)\n";
+	std::cout << "d), bound = 2,147,483,647, 31 guesses (10x money)\n";
 
 	int upperBound{};
 	int numGuesses{};
@@ -89,6 +84,7 @@ void playGuessingGame()
 		std::cout << '\n';
 		clearbuffer();
 	}
+
 	std::cout << '\n';
 	std::cout << "Alright, you chose " << upperBound << "!\n";
 	std::cout << "You will get " << numGuesses << " chances to guess the number I'm thinking of.  Press enter to generate a random number.\n";
@@ -184,5 +180,122 @@ void playGuessingGame()
 			clearbuffer();
 		}
 	}
+}
 
+void ruleRecap()
+{
+	clearbuffer();
+
+	std::cout << "Which rules would you like to go over?\n\n";
+	std::cout << "Press (a) for guessing game reminders.\n";
+	std::cout << "Press (b) for prize winning rules.\n";
+	std::cout << "Press (c) for an overview on the objective and reminders on levels and raises.\n";
+	std::cout << "Press (f) to exit.\n";
+
+	char input{};
+	std::cin >> input;
+	std::cout << '\n';
+	
+	while (input != 'a' && input != 'b' && input != 'f' && input != 'c')
+	{
+		std::cout << "Please enter one of the options above.\n";
+		std::cin >> input;
+		std::cout << '\n';
+	}
+
+	if (input == 'a')
+	{
+		clearbuffer();
+		viewGameRules();
+	}
+
+	if (input == 'b')
+	{
+		viewPrizeRules();
+	}
+
+	if (input == 'c')
+	{
+		clearbuffer();
+		viewObjectiveRules();
+	}
+
+	if (input == 'f')
+	{
+		clearbuffer();
+		return;
+	}
+
+	clearbuffer();
+	return;
+}
+
+static void viewGameRules()
+{
+	std::cout << "Here are some guessing game reminders, as requested:\n";
+	pressToContinue();
+	std::cout << "You need to win games to gain money.  Raises only come after you've won a certain amount of games.";
+	pressToContinue();
+	std::cout << "The games are purposefully rigged.  There is no 'secret technique' to winning.  That is the point.";
+	pressToContinue();
+	std::cout << "Other than that, the rest should be pretty self-explanatory.";
+	pressToContinue();
+	std::cout << "Just remember, if you feel like you're playing the game wrong, you're doing it right.";
+	pressToContinue();
+	std::cout << "\n\n";
+}
+
+static void viewPrizeRules()
+{
+	std::cout << '\n';
+	std::cout << "The rules are simple: (press enter to continue)\n";
+	pressToContinueGameVersion();
+	std::cout << "You input the amount of money you'd like to spend on a prize.";
+	pressToContinue();
+	std::cout << "(you must own the money in your wallet)";
+	pressToContinue();
+	std::cout << "I will then double your initial bet and then generate a random number between zero and double your initial bet.";
+	pressToContinue();
+	std::cout << "For example, let's say you bet 20 dollars on a prize.  Twenty times two is 40.  So I will generate a random number between zero and 40 that will end up being your prize winnings.";
+	pressToContinue();
+	std::cout << "Statistically, you are just as likely to win as you are to lose.  You could get $40 back and double your earnings, or you could lose it all.";
+	pressToContinue();
+	std::cout << "Isn't that fun?  Who doesn't love a little bit of chance?";
+	pressToContinue();
+	std::cout << "Anyways, it's your time to shine.";
+
+	pressToContinue();
+	std::cout << "\n\n";
+}
+
+static void viewObjectiveRules()
+{
+	std::cout << "Time to remind you why you're even playing this game:\n";
+	pressToContinue();
+	std::cout << "You want to become a millionare, remember?";
+	pressToContinue();
+	std::cout << "You may reply, 'Yes, but I am in huge debt.  I keep losing more than I am winning.'";
+	pressToContinue();
+	std::cout << "That is okay.  That is actually less concerning than if it were the other way around.\n";
+	pressToContinue();
+	std::cout << "Check out your inventory stats.  You will see the line, 'Next raise at _ games won.";
+	pressToContinue();
+	std::cout << "Below, you will see your total games won.  Once you reach this number, you will start earning much, much more than you will be losing per game.";
+	pressToContinue();
+	std::cout << "So, keep that number in mind.\n";
+	pressToContinue();
+
+	std::cout << "Now, you may have just increased levels, and wonder, 'Why did increasing my level make my lose more money?'";
+	pressToContinue();
+	std::cout << "Sorry, but that is how it works.  Just like taxes.  The more you make, the more you lose.  Levels are meant to make the game last longer.";
+	pressToContinue();
+	std::cout << "Usually, each raise will be followed by a level-up, to counteract your increased earnings with increased losses.";
+	pressToContinue();
+	std::cout << "Of course, this ends once you hit a million.  You can expect to hit a million only after about 100 wins :o\n";
+	pressToContinue();
+
+	std::cout << "So buckle up and get ready for a fun ride :)";
+	pressToContinue();
+
+	std::cout << "\n\n";
 }

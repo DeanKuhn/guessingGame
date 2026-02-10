@@ -5,7 +5,6 @@
 #include <iostream>
 #include <random>
 
-
 // number generator for prize range
 int static generatePrizeRange(int numDouble)
 {
@@ -22,45 +21,17 @@ void getPrize()
 {
 	if (stats::money <= 0)
 	{
-		std::cout << "Sorry, man, but you need money to play the prize game.\n";
+		std::cout << "Sorry, man, but you need money to play the prize game.";
 		pressToContinueGameVersion();
+		std::cout << "\n\n";
 		return;
 	}
 
-	std::cout << "Welcome to the arcade!  For the rules, press 'y' and hit enter.  Otherwise, hit any key and press enter to continue.\n";
-	char prizeRules{};
-	std::cin >> prizeRules;
-
-	if (prizeRules == 'y')
-	{
-		std::cout << '\n';
-		std::cout << "The rules are simple: (press enter to continue)";
-		pressToContinueGameVersion();
-		std::cout << "You input the amount of money you'd like to spend on a prize.";
-		pressToContinue();
-		std::cout << "(you must own the money in your wallet)";
-		pressToContinue();
-		std::cout << "I will then double your initial bet and then generate a random number between zero and double your initial bet.";
-		pressToContinue();
-		std::cout << "For example, let's say you bet 20 dollars on a prize.  Twenty times two is 40.  So I will generate a random number between zero and 40 that will end up being your prize winnings.";
-		pressToContinue();
-		std::cout << "Statistically, you are just as likely to win as you are to lose.  You could get $40 back and double your earnings, or you could lose it all.";
-		pressToContinue();
-		std::cout << "Isn't that fun?  Who doesn't love a little bit of chance?";
-		pressToContinue();
-		std::cout << "Anyways, it's your time to shine.";
-
-		clearbuffer();
-		std::cout << "\n\n";
-	}
-	else
-	{
-		clearbuffer();
-		std::cout << '\n';
-	}
+	std::cout << "Welcome to the arcade!\n";
 
 	std::cout << "How much would you like to bet on a prize?\n";
 	int bettingAmount{};
+
 	while (true)
 	{
 		std::cin >> bettingAmount;

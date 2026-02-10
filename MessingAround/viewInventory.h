@@ -9,7 +9,6 @@ void checkLevel();
 
 void checkGamesWon();
 
-
 // namespace for all the stats stuff
 namespace stats
 {

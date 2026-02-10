@@ -9,6 +9,5 @@ void clearbuffer();
 
 void pressToContinueGameVersion();
 
-
 #endif
 
