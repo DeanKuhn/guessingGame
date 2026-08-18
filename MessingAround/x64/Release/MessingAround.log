@@ -1,0 +1,10 @@
+﻿  getPrize.cpp
+  playGuessingGame.cpp
+  intro.cpp
+  main.cpp
+  viewInventory.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 151 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  MessingAround.vcxproj -> C:\Users\bibba\Code\guessingGame\x64\Release\MessingAround.exe
